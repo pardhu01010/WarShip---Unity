@@ -33,5 +33,5 @@ A 3D naval combat game built in Unity where players command a warship, battle ag
 * `Assets/Scripts`: Contains all core game logic (`ShipController`, `EnemyShipAI`, `GameManager`, etc).
 * `Assets/soundeffects`: Background audio and combat sound effects.
 
-## License
-Feel free to use this project for learning, modding, or extending your own Unity skills!
+
+
